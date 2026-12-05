@@ -53,7 +53,7 @@
 
 *Также можно ознакомиться с тем, как выглядят персонажи:*
 (Alicia.jpg?raw=true)
-(Cassius.jpg?raw=true)
+(Cassius.PNG?raw=true)
 
 </div>
 
